@@ -1,0 +1,10 @@
+{
+  "appId": "com.quietunfinished.axis",
+  "appName": "Axis",
+  "webDir": "www",
+  "backgroundColor": "#f5f7f2",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#f5f7f2"
+  }
+}
